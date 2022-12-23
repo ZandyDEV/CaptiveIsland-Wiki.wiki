@@ -1,0 +1,84 @@
+![](https://imgur.com/F21BRiD.png)
+  - Tutorial Book
+    - Achieved by reading the given **Tutorial Book**
+  - Getting Wood
+    - Achieved by breaking a **Wood Log**
+    - Required achievement to unlock: **Tutorial Book**
+  - Bench Making
+    - Achieved by crafting a **Crafting Table**
+    - Required achievement to unlock: **Getting Wood**
+  - Time to Mine
+    - Achieved by crafting a **Wooden Pickaxe**
+    - Required achievement to unlock: **Bench Making**
+  - Hot Topic
+    - Achieved by crafting a **Furnace**
+    - Required achievement to unlock: **Time to Mine**
+  - Getting an Upgrade
+    - Achieved by crafting a **Stone Pickaxe**
+    - Required achievement to unlock: **Time to Mine**
+  - Acquire Hardware
+    - Achieved by smelting an **Iron Ore** in the furnace.
+    - Required achievement to unlock: **Hot Topic**
+  - DIAMONDS!
+    - Achieved by mining a **Diamond Ore**
+    - Required achievement to unlock: **Getting an Upgrade**
+  - Enchanter
+    - Achieved by crafting an **Enchantment Table**
+    - Required achievement to unlock: **DIAMONDS!**
+  - Into the Nether
+    - Achieved by building a **Nether Portal**
+    - Required achievement to unlock: **DIAMONDS!**
+  - Into Fire
+    - Achieved by killing a **Blaze** and pick its **Blaze Rod**
+    - Required achievement to unlock: **Into the Nether**
+  - Local Brewery
+    - Achieved by brewing a **Potion**
+    - Required achievement to unlock: **Into Fire**
+  - Librarian
+    - Achieved by crafting **Bookshelves** to evolve the **Enchantment Table**
+    - Required achievement to unlock: **Enchanter**
+  - Dispense with this
+    - Achieved by crafting a **Dispenser**
+    - Required achievement to unlock: **Time to Mine**
+  - Delicious Fish
+    - Achieved by catching a **Fish**
+    - Required achievement to unlock: **Bench Making**
+  - Pork Chop
+    - Achieved by eating a **Pork Chop**
+    - Required achievement to unlock: **Hot Topic**
+  - Have a Shearful Day
+    - Achieved by using **Shears** to obtain **Wool** from a sheep
+    - Required achievement to unlock: **Acquire Hardware**
+  - Time to Farm
+    - Achieved by crafting a **Hoe**
+    - Required achievement to unlock: **Bench Making**
+  - Bake Bread
+    - Achieved by crafting a **Bread**
+    - Required achievement to unlock: **Time to Farm**
+  - The Lie
+    - Achieved by crafting a **Cake**
+    - Required achievement to unlock: **Time to Farm**
+  - When Pigs Fly
+    - Achieved by riding a **Pig** with a **Carrot on a Stick** and have the Pig to get hurt from **Falling Damage**
+    - Required achievement to unlock: **Time to Farm**
+  - Repopulation
+    - Achieved by breeding two **Cows** with **Wheat**
+    - Required achievement to unlock: **Time to Farm**
+  - Time to Strike
+    - Achieved by crafting a **Sword** (Wood, Stone, Iron, Diamond, Gold, Netherite)
+    - Required achievement to unlock: **Bench Making**
+  - Monster Hunter
+    - Achieved by killing a mob.
+    - Required achievement to unlock: **Bench Making**
+  - Cow Tipper
+    - Achieved by killing a **Cow** and pick its **Leather**
+    - Required achievement to unlock: **Bench Making**
+  - Pot Planter
+    - Achieved by crafting and planting a **Flower Pot**
+    - Required achievement to unlock: **Bench Making**
+  - It's a Sign
+    - Achieved by crafting and placing a *Sign*
+    - Required achievement to unlock: **Bench Making**
+  - Archer
+    - Achieved by killing a **Creeper** with **Arrows*
+    - Required achievement to unlock: **Bench Making**
