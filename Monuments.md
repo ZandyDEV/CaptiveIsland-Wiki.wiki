@@ -2,70 +2,124 @@
   - Yellow
     - Required block to complete: **x3 Yellow Terracotta**
     - Reward:
-      - Red Desert: x1 Adult Ocelot, x1 Baby Ocelot
-      - Winter Forest: x1 Yellow Dyed Sheep
+      - Red Desert:
+        - x1 Adult Ocelot
+        - x1 Baby Ocelot
+      - Winter Forest:
+        - x1 Yellow Dyed Sheep
   - Red
     - Required block to complete: **x3 Red Terracotta**
     - Reward:
-      - Red Desert: x2 Mushroom Cows
-      - Winter Forest: x3 Tipped Arrows [Instant Healing]
+      - Red Desert:
+        - x2 Mushroom Cows
+      - Winter Forest:
+        - x3 Tipped Arrows [Instant Healing]
   - Blue
     - Required block to complete: **x3 Blue Terracotta**
     - Reward:
-      - Red Desert: x2 Light Blue Dyed Sheeps
-      - Winter Forest: x1 Blue Dyed Sheep, x16 Lapis Blocks, x2 Splash Potions [Night Vision]
+      - Red Desert: 
+        - x2 Light Blue Dyed Sheeps
+      - Winter Forest: 
+        - x1 Blue Dyed Sheep
+        - x16 Lapis Blocks
+        - x2 Splash Potions [Night Vision]
   - Brown
     - Required block to complete: **x3 Brown Terracotta**
     - Reward:
-      - Red Desert: x2 Cows
-      - Winter Forest: x2 Cows, x4 Cooked Mutton
+      - Red Desert: 
+        - x2 Cows
+      - Winter Forest: 
+        - x2 Cows
+        - x4 Cooked Mutton
   - Lime
     - Required block to complete: **x3 Lime Terracotta**
     - Reward:
-      - Red Desert: x16 Slime Blocks
-      - Winter Forest: x4 Tipped Arrows [Poison], x16 Slime Blocks
+      - Red Desert: 
+        - x16 Slime Blocks
+      - Winter Forest: 
+        - x4 Tipped Arrows [Poison]
+        - x16 Slime Blocks
   - Light Gray
     - Required block to complete: **x3 Light Gray Terracotta**
     - Reward:
-      - Red Desert: x2 Rabbits
-      - Winter Forest: x1 Saddle, x64 Red Sand, x2 Splash Potions [Fire Resistance]
+      - Red Desert: 
+        - x2 Rabbits
+      - Winter Forest: 
+        - x1 Saddle
+        - x64 Red Sand
+        - x2 Splash Potions [Fire Resistance]
   - White
     - Required block to complete: **x3 White Terracotta**
     - Reward:
-      - Red Desert: x2 Chickens
-      - Winter Forest: x2 Chickens, x1 Music Disc 13, x2 Bone Blocks
+      - Red Desert:
+        - x2 Chickens
+      - Winter Forest:
+        - x2 Chickens
+        - x1 Music Disc 13
+        - x2 Bone Blocks
   - Clay
     - Required block to complete: **x3 Clay Block**
     - Reward:
-      - Red Desert: x16 TNT Blocks
-      - Winter Forest: x32 Glass, x2 Lingering Potion [Regeneration], x2 Lingering Potion [Speed]
+      - Red Desert:
+        - x16 TNT Blocks
+      - Winter Forest:
+        - x32 Glass
+        - x2 Lingering Potion [Regeneration]
+        - x2 Lingering Potion [Speed]
   - Green
     - Required block to complete: **x3 Green Terracotta**
     - Reward:
-      - Red Desert: x16 Experience Bottles
-      - Winter Forest: x3 Slime Ball, x4 Jungle Sapling
+      - Red Desert:
+        - x16 Experience Bottles
+      - Winter Forest:
+        - x3 Slime Ball
+        - x4 Jungle Sapling
   - Magenta
     - Required block to complete: **x3 Magenta Terracotta**
     - Reward:
-      - Red Desert: x1 Ender Chest
-      - Winter Forest: x1 Shulker Shell, x8 Chorus Fruit, x64 Purpur Blocks
+      - Red Desert:
+        - x1 Ender Chest
+      - Winter Forest:
+        - x1 Shulker Shell
+        - x8 Chorus Fruit
+        - x64 Purpur Blocks
   - Pink
     - Required block to complete: **x3 Pink Terracotta**
     - Reward:
-      - Red Desert: x2 Pigs
-      - Winter Forest: x2 Pigs, x2 Splash Potions [Instant Healing]
+      - Red Desert:
+        - x2 Pigs
+      - Winter Forest:
+        - x2 Pigs,
+        - x2 Splash Potions [Instant Healing]
   - Gold
     - Required block to complete: **x3 Gold Block**
     - Reward:
-      - Red Desert: x1 Golden Pickaxe [Unbreaking III, Fire Aspect II, Looting II], x1 Enchanted Golden Apple
-      - Winter Forest: x1 Golden Sword [Bane of Arthropods V, Knockback V], x1 Enchanted Golden Apple
+      - Red Desert:
+        - x1 Golden Pickaxe [Unbreaking III, Fire Aspect II, Looting II]
+        - x1 Enchanted Golden Apple
+      - Winter Forest:
+        - x1 Golden Sword [Bane of Arthropods V, Knockback V]
+        - x1 Enchanted Golden Apple
   - Diamond
     - Required block to complete: **x3 Diamond Block**
     - Reward:
-      - Red Desert: x1 Diamond Helmet [Respiration II], x1 Diamond Chestplate [Projectile Protection I], x1 Diamond Leggings [Thorns II], x1 Diamond Boots [Feather Falling II]
-      - Winter Forest: x1 Diamond Helmet, x1 Diamond Chestplate, x1 Diamond Leggings, x1 Diamond Boots, x1 Totem of Undying, x1 Tropical Fish "Helpful Clownfish" [Looting III]
+      - Red Desert:
+        - x1 Diamond Helmet [Respiration II]
+        - x1 Diamond Chestplate [Projectile Protection I]
+        - x1 Diamond Leggings [Thorns II]
+        - x1 Diamond Boots [Feather Falling II]
+      - Winter Forest:
+        - x1 Diamond Helmet
+        - x1 Diamond Chestplate
+        - x1 Diamond Leggings
+        - x1 Diamond Boots
+        - x1 Totem of Undying
+        - x1 Tropical Fish "Helpful Clownfish" [Looting III]
   - Emerald
     - Required block to complete: **x3 Emerald Block**
     - Reward:
-      - Red Desert: x2 Villagers, x1 Blaze Rod "Staff of the Monuments" [Knockback X, Fire Aspect II, Sharpness III]
-      - Winter Forest: x2 Villagers
+      - Red Desert:
+        - x2 Villagers
+        - x1 Blaze Rod "Staff of the Monuments" [Knockback X, Fire Aspect II, Sharpness III]
+      - Winter Forest:
+        - x2 Villagers
