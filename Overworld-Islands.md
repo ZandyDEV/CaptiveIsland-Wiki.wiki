@@ -8,5 +8,6 @@
     - Slimes _(Depending on the dungeon area and island type)_
   - Have Monuments that upon completion, offer rewards in the center of the island _(excluding Forest island)_ 
     - [Click here for Monuments Wiki](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Monuments)
+  - Have Treasure Chests
   - Have Mineshafts _(Not all island types have them for diversity)_
   - Have End Portals that help to unlock the **End Island**
