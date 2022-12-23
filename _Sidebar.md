@@ -1,2 +1,16 @@
 # Main Features
-  - Test
+  - Overworld Islands
+  - Nether Islands
+  - End Islands
+  - Achievements
+  - Monuments
+  - Teams
+  - Islands & Players Statistics
+
+# Other Features
+  - Per-Player Language
+  - Scoreboard
+  - Tablist & Chat Formatting
+  - Placeholders
+  - Languages
+  -  -
