@@ -1,8 +1,8 @@
 ![](https://imgur.com/B4YFAgE.png)
-  - Overworld Islands
-  - Nether Islands
-  - End Islands
-  - Achievements
-  - Monuments
-  - Teams
-  - Islands & Players Statistics
+  - [Overworld Islands](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Overworld-Islands)
+  - [Nether Islands](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Nether-Islands)
+  - [End Islands](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/End-Islands)
+  - [Achievements](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Achievements)
+  - [Monuments](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Monuments)
+  - [Teams](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Teams)
+  - [Islands & Players Statistics](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Islands-&-Players-Statistics)
