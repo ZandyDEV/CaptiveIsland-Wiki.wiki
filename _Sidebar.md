@@ -23,3 +23,5 @@
 # [Plugin Requirements](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Plugin-Requirements)
 
 # [Plugin Setup](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Plugin-Setup)
+
+# [Demo Server](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Demo-Server)
