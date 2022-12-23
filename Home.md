@@ -3,13 +3,13 @@
 ![](https://imgur.com/74q0n5n.png)
 
 # Categories
-  - Main Features
-  - Other Features
-  - Commands & Permissions
-  - Demo Server
-  - Plugin Requirements
-  - Plugin Setup
-  - Terms & Conditions
+  - [Main Features]
+  - [Other Features]
+  - [Commands & Permissions]
+  - [Demo Server]
+  - [Plugin Requirements]
+  - [Plugin Setup]
+  - [Terms & Conditions]
 
 # Development API
 Coming soon!
