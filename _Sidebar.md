@@ -1,4 +1,4 @@
-# Main Features
+# [Main Features](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Main-Features)
   - Overworld Islands
   - Nether Islands
   - End Islands
@@ -7,7 +7,7 @@
   - Teams
   - Islands & Players Statistics
 
-# Other Features
+# [Other Features](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Other-Features)
   - Per-Player Language
   - Scoreboard
   - Tablist & Chat Formatting
@@ -16,10 +16,10 @@
   - Customisable config
   - Developer API
 
-# Commands
+# [Commands](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Commands)
   - Player Commands
   - Admin Comands
 
-# Plugin Requirements
+# [Plugin Requirements](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Plugin-Requirements)
 
-# [Plugin Setup](google.com)
+# [Plugin Setup](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Plugin-Setup)
