@@ -13,4 +13,14 @@
   - Tablist & Chat Formatting
   - Placeholders
   - Languages
-  -  -
+    - English
+  - Customisable config
+  - Developer API
+
+# Commands
+  - Player Commands
+  - Admin Comands
+
+# Plugin Requirements
+
+# Plugin Setup
