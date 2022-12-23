@@ -22,4 +22,4 @@
 
 # Plugin Requirements
 
-# Plugin Setup
+# [Plugin Setup](google.com)
