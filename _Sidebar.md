@@ -13,7 +13,6 @@
   - Tablist & Chat Formatting
   - Placeholders
   - Languages
-    - English
   - Customisable config
   - Developer API
 
