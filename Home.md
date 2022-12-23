@@ -3,13 +3,13 @@
 ![](https://imgur.com/74q0n5n.png)
 
 # Categories
-  - [Main Features]
-  - [Other Features]
-  - [Commands & Permissions]
-  - [Demo Server]
-  - [Plugin Requirements]
-  - [Plugin Setup]
-  - [Terms & Conditions]
+  - [Main Features](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Main-Features)
+  - [Other Features](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Other-Features)
+  - [Commands & Permissions](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Commands-&-Permissions)
+  - [Plugin Requirements](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Plugin-Requirements)
+  - [Plugin Setup](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Plugin-Setup)
+  - [Terms & Conditions](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Terms-&-Conditions)
+  - [Demo Server](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Demo-Server)
 
 # Development API
 Coming soon!
