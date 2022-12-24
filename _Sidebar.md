@@ -13,7 +13,7 @@
   - [Tablist & Chat Formatting](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Tablist-&-Chat-Formatting)
   - [Placeholders](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Placeholders)
   - [Languages](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Languages)
-  - [Customisable config](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Configurations)
+  - [Configurations](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Configurations)
   - [Developer API](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Developer-API)
 
 # [Commands](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Commands)
