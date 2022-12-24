@@ -4,7 +4,7 @@
 # Categories
   - [Main Features](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Main-Features)
   - [Other Features](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Other-Features)
-  - [Commands & Permissions](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Commands-&-Permissions)
+  - [Commands](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Commands)
   - [Plugin Requirements](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Plugin-Requirements)
   - [Plugin Setup](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Plugin-Setup)
   - [Terms & Conditions](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Terms-&-Conditions)
