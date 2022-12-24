@@ -1,0 +1,8 @@
+![](https://imgur.com/tD95XT1.png)
+  - [Per-Player Language](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Per-Player-Language)
+  - [Scoreboard](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Scoreboard)
+  - [Tablist & Chat Formatting](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Tablist-&-Chat-Formatting)
+  - [Placeholders](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Placeholders)
+  - [Languages](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Languages)
+  - [Configurations](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Configurations)
+  - [Developer API](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Developer-API)
