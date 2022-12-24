@@ -1,4 +1,3 @@
-
 # Welcome to the Captive Island wiki!
 ![](https://imgur.com/74q0n5n.png)
 
