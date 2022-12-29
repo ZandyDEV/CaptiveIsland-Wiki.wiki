@@ -1,5 +1,5 @@
 ![](https://imgur.com/GJjqZ6M.png)  
-This plugin allows multiple languages to be displayed at the same time, for different users.
+This plugin allows multiple languages to be displayed at the same time, for different users.  
 Available languages are:
   - English
   - Romanian _(Coming soon)_
