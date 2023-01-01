@@ -10,8 +10,7 @@
   - [Terms & Conditions](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Terms-&-Conditions)
   - [Demo Server](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Demo-Server)
 
-# Development API
-Coming soon!
+# [Development API](https://github.com/ZandyDEV/CaptiveIsland-Wiki/wiki/Developer-API)
 
 # Support
 
