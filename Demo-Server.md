@@ -14,4 +14,4 @@ Server specifications:
   - Region:
     - Europe
   - Host:
-    - (PebbleHost)[https://pebblehost.com]
+    - [PebbleHost](https://pebblehost.com)
