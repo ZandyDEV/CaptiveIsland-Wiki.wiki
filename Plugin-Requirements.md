@@ -20,9 +20,7 @@ Java version:
     - `1.19.x`
 
 Dependencies (Must have):
-  - [WorldEdit](https://dev.bukkit.org/projects/worldedit)  
-or
-  - [FastAsyncWorldEdit](https://intellectualsites.github.io/download/fawe.html) _(Recommended for a better performance)_
+  - [WorldEdit](https://dev.bukkit.org/projects/worldedit) / [FastAsyncWorldEdit](https://intellectualsites.github.io/download/fawe.html) _(Recommended for a better performance)_
 
 Soft-Dependencies (Optional)
   - [SkinsRestorer](https://www.spigotmc.org/resources/skinsrestorer.2124/)
