@@ -1,5 +1,5 @@
 ![](https://imgur.com/2uv6atM.png)
-  - `/cia setLobby` (Sets the default spawn)
+  - `/cia setLobby` _(Sets the default spawn)_
 
 **Permissions**
   - `captiveisland.admin`
